@@ -1,0 +1,1124 @@
+{
+ "particles": [
+  {
+   "id": "u",
+   "name": "Up quark",
+   "symbol": "u",
+   "sub": "",
+   "sup": "",
+   "family": "quark",
+   "generation": 1,
+   "column": 0,
+   "row": 0,
+   "mass": 2.16,
+   "massText": "2.16 MeV",
+   "charge": 2,
+   "spin": "1/2",
+   "colour": "Red, green or blue",
+   "forces": [
+    "strong",
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "Stable inside a proton",
+   "antiName": "Up antiquark",
+   "antiNote": "",
+   "summary": "The lightest quark. Two up quarks and one down quark make a proton.",
+   "role": "Builds protons and neutrons, so it is in every atom of your body.",
+   "fact": "The three quarks in a proton add up to only about 1% of its mass. The rest is the energy of the strong force holding them together.",
+   "predictedYear": 1964,
+   "predictedBy": "Murray Gell-Mann and George Zweig",
+   "year": 1968,
+   "by": "MIT and SLAC team led by Friedman, Kendall and Taylor",
+   "where": "SLAC, California",
+   "how": "Fast electrons fired at protons bounced off small, hard points inside: quarks."
+  },
+  {
+   "id": "d",
+   "name": "Down quark",
+   "symbol": "d",
+   "sub": "",
+   "sup": "",
+   "family": "quark",
+   "generation": 1,
+   "column": 0,
+   "row": 1,
+   "mass": 4.7,
+   "massText": "4.70 MeV",
+   "charge": -1,
+   "spin": "1/2",
+   "colour": "Red, green or blue",
+   "forces": [
+    "strong",
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "Stable in most nuclei",
+   "antiName": "Down antiquark",
+   "antiNote": "",
+   "summary": "The up quark's slightly heavier partner. Two down quarks and one up quark make a neutron.",
+   "role": "Builds neutrons and protons. When a down quark turns into an up quark, a neutron becomes a proton.",
+   "fact": "Because the down quark is a little heavier than the up quark, neutrons decay into protons and not the other way round. That is why hydrogen exists.",
+   "predictedYear": 1964,
+   "predictedBy": "Murray Gell-Mann and George Zweig",
+   "year": 1968,
+   "by": "MIT and SLAC team led by Friedman, Kendall and Taylor",
+   "where": "SLAC, California",
+   "how": "The same electron experiments that revealed the up quark showed both kinds inside protons and neutrons."
+  },
+  {
+   "id": "c",
+   "name": "Charm quark",
+   "symbol": "c",
+   "sub": "",
+   "sup": "",
+   "family": "quark",
+   "generation": 2,
+   "column": 1,
+   "row": 0,
+   "mass": 1273,
+   "massText": "1.273 GeV",
+   "charge": 2,
+   "spin": "1/2",
+   "colour": "Red, green or blue",
+   "forces": [
+    "strong",
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "About 1 trillionth of a second",
+   "antiName": "Charm antiquark",
+   "antiNote": "",
+   "summary": "A heavy cousin of the up quark, about 590 times its mass.",
+   "role": "Appears briefly in cosmic rays and particle colliders.",
+   "fact": "Two teams found it at almost the same moment in November 1974. One called the new particle J, the other psi, so it is still called J/psi.",
+   "predictedYear": 1970,
+   "predictedBy": "Sheldon Glashow, John Iliopoulos and Luciano Maiani",
+   "year": 1974,
+   "by": "Teams led by Burton Richter and Samuel Ting",
+   "where": "SLAC, California, and Brookhaven, New York",
+   "how": "Both teams saw a sharp new peak: the J/psi, a charm quark bound to its antiquark."
+  },
+  {
+   "id": "s",
+   "name": "Strange quark",
+   "symbol": "s",
+   "sub": "",
+   "sup": "",
+   "family": "quark",
+   "generation": 2,
+   "column": 1,
+   "row": 1,
+   "mass": 92.9,
+   "massText": "92.9 MeV",
+   "charge": -1,
+   "spin": "1/2",
+   "colour": "Red, green or blue",
+   "forces": [
+    "strong",
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "About 10 billionths of a second",
+   "antiName": "Strange antiquark",
+   "antiNote": "",
+   "summary": "A heavier cousin of the down quark, found inside kaons and other strange particles.",
+   "role": "Made when cosmic rays hit the air. It may also exist deep inside neutron stars.",
+   "fact": "It got its name because particles containing it lived strangely long: about 10 trillion times longer than expected.",
+   "predictedYear": 1964,
+   "predictedBy": "Murray Gell-Mann and George Zweig",
+   "year": 1947,
+   "by": "George Rochester and Clifford Butler",
+   "where": "University of Manchester, England",
+   "how": "Cosmic rays left V-shaped tracks in a cloud chamber. They came from kaons, the first known particles with a strange quark."
+  },
+  {
+   "id": "t",
+   "name": "Top quark",
+   "symbol": "t",
+   "sub": "",
+   "sup": "",
+   "family": "quark",
+   "generation": 3,
+   "column": 2,
+   "row": 0,
+   "mass": 172600,
+   "massText": "172.6 GeV",
+   "charge": 2,
+   "spin": "1/2",
+   "colour": "Red, green or blue",
+   "forces": [
+    "strong",
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "About 5 × 10⁻²⁵ seconds",
+   "antiName": "Top antiquark",
+   "antiNote": "",
+   "summary": "The heaviest known fundamental particle. One top quark has about the mass of 184 protons, close to a whole tungsten atom.",
+   "role": "Made only in the most powerful colliders. Its huge mass helps physicists test the Higgs field.",
+   "fact": "It decays so fast that it has no time to join other quarks, so it is the one quark we can study on its own.",
+   "predictedYear": 1973,
+   "predictedBy": "Makoto Kobayashi and Toshihide Maskawa",
+   "year": 1995,
+   "by": "CDF and D0 collaborations",
+   "where": "Fermilab, Illinois",
+   "how": "Protons and antiprotons smashed together in the Tevatron made a few top and antitop pairs among trillions of collisions."
+  },
+  {
+   "id": "b",
+   "name": "Bottom quark",
+   "symbol": "b",
+   "sub": "",
+   "sup": "",
+   "family": "quark",
+   "generation": 3,
+   "column": 2,
+   "row": 1,
+   "mass": 4186,
+   "massText": "4.186 GeV",
+   "charge": -1,
+   "spin": "1/2",
+   "colour": "Red, green or blue",
+   "forces": [
+    "strong",
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "About 1.5 trillionths of a second",
+   "antiName": "Bottom antiquark",
+   "antiNote": "",
+   "summary": "The heaviest quark that can join others, at more than four times the mass of a proton.",
+   "role": "Studied to learn why the universe holds more matter than antimatter.",
+   "fact": "It is also called beauty, and one of the experiments at CERN is named LHCb after it.",
+   "predictedYear": 1973,
+   "predictedBy": "Makoto Kobayashi and Toshihide Maskawa",
+   "year": 1977,
+   "by": "E288 team led by Leon Lederman",
+   "where": "Fermilab, Illinois",
+   "how": "A bump in pairs of muons revealed the upsilon, a bottom quark bound to its antiquark."
+  },
+  {
+   "id": "e",
+   "name": "Electron",
+   "symbol": "e",
+   "sub": "",
+   "sup": "",
+   "family": "lepton",
+   "generation": 1,
+   "column": 0,
+   "row": 2,
+   "mass": 0.51099895,
+   "massText": "0.511 MeV",
+   "charge": -3,
+   "spin": "1/2",
+   "colour": "None",
+   "forces": [
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "Stable",
+   "antiName": "Positron",
+   "antiNote": "Found by Carl Anderson in 1932. Hospitals use positrons in PET scans.",
+   "summary": "The light, negative particle that surrounds every atom.",
+   "role": "Carries electric current, forms chemical bonds and lights up your screen.",
+   "fact": "It was the first fundamental particle ever found. As far as anyone can measure, it has no size at all.",
+   "predictedYear": 1874,
+   "predictedBy": "George Johnstone Stoney",
+   "year": 1897,
+   "by": "J.J. Thomson",
+   "where": "Cavendish Laboratory, Cambridge",
+   "how": "Thomson bent cathode rays with electric and magnetic fields and showed they were particles far lighter than any atom."
+  },
+  {
+   "id": "mu",
+   "name": "Muon",
+   "symbol": "μ",
+   "sub": "",
+   "sup": "",
+   "family": "lepton",
+   "generation": 2,
+   "column": 1,
+   "row": 2,
+   "mass": 105.6583755,
+   "massText": "105.7 MeV",
+   "charge": -3,
+   "spin": "1/2",
+   "colour": "None",
+   "forces": [
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "2.2 millionths of a second",
+   "antiName": "Antimuon",
+   "antiNote": "",
+   "summary": "The electron's heavier cousin, 207 times its mass.",
+   "role": "Rains down from cosmic rays all the time. Muons have been used to look inside pyramids and volcanoes.",
+   "fact": "About one muon passes through your hand every second. When it was found, the physicist Isidor Rabi asked: \"Who ordered that?\"",
+   "predictedYear": null,
+   "predictedBy": null,
+   "year": 1936,
+   "by": "Carl Anderson and Seth Neddermeyer",
+   "where": "Caltech, California",
+   "how": "Cosmic-ray tracks bent less than an electron's and more than a proton's, so they came from something in between."
+  },
+  {
+   "id": "tau",
+   "name": "Tau",
+   "symbol": "τ",
+   "sub": "",
+   "sup": "",
+   "family": "lepton",
+   "generation": 3,
+   "column": 2,
+   "row": 2,
+   "mass": 1776.93,
+   "massText": "1.777 GeV",
+   "charge": -3,
+   "spin": "1/2",
+   "colour": "None",
+   "forces": [
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "0.29 trillionths of a second",
+   "antiName": "Antitau",
+   "antiNote": "",
+   "summary": "The heaviest lepton, nearly twice the mass of a proton.",
+   "role": "Made in colliders. It is the only lepton heavy enough to decay into particles made of quarks.",
+   "fact": "Its name comes from triton, the Greek word for third: it was the third charged lepton to be found.",
+   "predictedYear": 1971,
+   "predictedBy": "Yung-su Tsai",
+   "year": 1975,
+   "by": "Martin Perl and his team",
+   "where": "SLAC, California",
+   "how": "Electron and positron collisions gave pairs of one electron and one muon, with energy missing. A new, heavy lepton explained them."
+  },
+  {
+   "id": "nue",
+   "name": "Electron neutrino",
+   "symbol": "ν",
+   "sub": "e",
+   "sup": "",
+   "family": "lepton",
+   "generation": 1,
+   "column": 0,
+   "row": 3,
+   "mass": null,
+   "massText": "Under 0.45 eV",
+   "charge": 0,
+   "spin": "1/2",
+   "colour": "None",
+   "forces": [
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "Stable, as far as we know",
+   "antiName": "Electron antineutrino",
+   "antiNote": "",
+   "summary": "A ghostly particle with almost no mass that hardly ever touches matter.",
+   "role": "Pours out of the Sun and nuclear reactors. It is made whenever a neutron decays.",
+   "fact": "Tens of billions of neutrinos from the Sun pass through your thumbnail every second, and you never feel one.",
+   "predictedYear": 1930,
+   "predictedBy": "Wolfgang Pauli",
+   "year": 1956,
+   "by": "Clyde Cowan and Frederick Reines",
+   "where": "Savannah River, South Carolina",
+   "how": "Antineutrinos from a nuclear reactor turned a few protons in a water tank into neutrons and positrons, with a telltale double flash."
+  },
+  {
+   "id": "numu",
+   "name": "Muon neutrino",
+   "symbol": "ν",
+   "sub": "μ",
+   "sup": "",
+   "family": "lepton",
+   "generation": 2,
+   "column": 1,
+   "row": 3,
+   "mass": null,
+   "massText": "Under 0.45 eV",
+   "charge": 0,
+   "spin": "1/2",
+   "colour": "None",
+   "forces": [
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "Stable, as far as we know",
+   "antiName": "Muon antineutrino",
+   "antiNote": "",
+   "summary": "The muon's ghostly partner. It proved that there is more than one kind of neutrino.",
+   "role": "Made when cosmic rays hit the air. Physicists send beams of them hundreds of kilometres through the Earth.",
+   "fact": "Neutrinos change type as they fly. One that starts as a muon neutrino can arrive as a tau neutrino.",
+   "predictedYear": null,
+   "predictedBy": null,
+   "year": 1962,
+   "by": "Leon Lederman, Melvin Schwartz and Jack Steinberger",
+   "where": "Brookhaven, New York",
+   "how": "A neutrino beam passed through 13 metres of steel made muons, not electrons, so these neutrinos were a different kind."
+  },
+  {
+   "id": "nutau",
+   "name": "Tau neutrino",
+   "symbol": "ν",
+   "sub": "τ",
+   "sup": "",
+   "family": "lepton",
+   "generation": 3,
+   "column": 2,
+   "row": 3,
+   "mass": null,
+   "massText": "Under 0.45 eV",
+   "charge": 0,
+   "spin": "1/2",
+   "colour": "None",
+   "forces": [
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "Stable, as far as we know",
+   "antiName": "Tau antineutrino",
+   "antiNote": "",
+   "summary": "The last lepton to be found, and one of the hardest particles to catch.",
+   "role": "Appears when other neutrinos change type on long journeys.",
+   "fact": "The first claim rested on just four events, picked out of millions of recorded events.",
+   "predictedYear": 1975,
+   "predictedBy": "Expected once the tau was found",
+   "year": 2000,
+   "by": "DONUT collaboration",
+   "where": "Fermilab, Illinois",
+   "how": "Tau neutrinos hit layers of iron and photographic film and left short tracks with a kink, the mark of a tau."
+  },
+  {
+   "id": "g",
+   "name": "Gluon",
+   "symbol": "g",
+   "sub": "",
+   "sup": "",
+   "family": "gauge",
+   "generation": 0,
+   "column": 3,
+   "row": 0,
+   "mass": 0,
+   "massText": "0",
+   "charge": 0,
+   "spin": "1",
+   "colour": "A colour and an anticolour",
+   "forces": [
+    "strong",
+    "gravity"
+   ],
+   "lifetime": "Never seen alone",
+   "antiName": "Itself, with its colours swapped",
+   "antiNote": "",
+   "summary": "The carrier of the strong force. Gluons glue quarks together.",
+   "role": "Holds quarks inside protons and neutrons, and so holds every atomic nucleus together.",
+   "fact": "Pull two quarks apart and the gluon link does not weaken. It stores energy until it snaps and makes two new quarks.",
+   "predictedYear": 1973,
+   "predictedBy": "Harald Fritzsch, Murray Gell-Mann and Heinrich Leutwyler",
+   "year": 1979,
+   "by": "TASSO, JADE, MARK J and PLUTO collaborations",
+   "where": "DESY, Hamburg",
+   "how": "Some electron and positron collisions sprayed out three jets of particles where two were expected. The third came from a gluon."
+  },
+  {
+   "id": "gamma",
+   "name": "Photon",
+   "symbol": "γ",
+   "sub": "",
+   "sup": "",
+   "family": "gauge",
+   "generation": 0,
+   "column": 3,
+   "row": 1,
+   "mass": 0,
+   "massText": "0",
+   "charge": 0,
+   "spin": "1",
+   "colour": "None",
+   "forces": [
+    "electromagnetic",
+    "gravity"
+   ],
+   "lifetime": "Stable",
+   "antiName": "Itself",
+   "antiNote": "",
+   "summary": "A particle of light, and the carrier of the electromagnetic force.",
+   "role": "Brings sunlight, radio, Wi-Fi and X-rays. It also holds electrons to atoms.",
+   "fact": "Photons from the edge of the visible universe have travelled for more than 13 billion years to reach us.",
+   "predictedYear": 1905,
+   "predictedBy": "Albert Einstein",
+   "year": 1923,
+   "by": "Arthur Compton",
+   "where": "Washington University, St Louis",
+   "how": "X-rays bouncing off electrons lost energy just as one billiard ball does when it hits another. Light acts as particles too."
+  },
+  {
+   "id": "z",
+   "name": "Z boson",
+   "symbol": "Z",
+   "sub": "",
+   "sup": "",
+   "family": "gauge",
+   "generation": 0,
+   "column": 3,
+   "row": 2,
+   "mass": 91188,
+   "massText": "91.19 GeV",
+   "charge": 0,
+   "spin": "1",
+   "colour": "None",
+   "forces": [
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "About 3 × 10⁻²⁵ seconds",
+   "antiName": "Itself",
+   "antiNote": "",
+   "summary": "A neutral carrier of the weak force, almost 100 times as heavy as a proton.",
+   "role": "Lets neutrinos bounce off matter without changing into anything else.",
+   "fact": "Counting how Z bosons decay showed that there are exactly three kinds of light neutrino, so there are most likely only three generations.",
+   "predictedYear": 1968,
+   "predictedBy": "Glashow, Weinberg and Salam",
+   "year": 1983,
+   "by": "UA1 and UA2 collaborations, led by Carlo Rubbia and Pierre Darriulat",
+   "where": "CERN, Geneva",
+   "how": "Proton and antiproton collisions gave a few pairs of electrons whose energies added up to about 91 GeV."
+  },
+  {
+   "id": "w",
+   "name": "W boson",
+   "symbol": "W",
+   "sub": "",
+   "sup": "±",
+   "family": "gauge",
+   "generation": 0,
+   "column": 3,
+   "row": 3,
+   "mass": 80362.5,
+   "massText": "80.36 GeV",
+   "charge": 3,
+   "spin": "1",
+   "colour": "None",
+   "forces": [
+    "electromagnetic",
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "About 3 × 10⁻²⁵ seconds",
+   "antiName": "W⁺ and W⁻ are each other's antiparticle",
+   "antiNote": "",
+   "summary": "A charged carrier of the weak force. It can turn one kind of quark or lepton into another.",
+   "role": "Drives radioactive beta decay and the fusion that makes the Sun shine.",
+   "fact": "It is the only particle that changes a quark's flavour. Without it the Sun could not turn hydrogen into helium.",
+   "predictedYear": 1968,
+   "predictedBy": "Glashow, Weinberg and Salam",
+   "year": 1983,
+   "by": "UA1 and UA2 collaborations, led by Carlo Rubbia and Pierre Darriulat",
+   "where": "CERN, Geneva",
+   "how": "A single high-energy electron flew out one side and nothing showed on the other: an unseen neutrino had left with it."
+  },
+  {
+   "id": "h",
+   "name": "Higgs boson",
+   "symbol": "H",
+   "sub": "",
+   "sup": "",
+   "family": "higgs",
+   "generation": 0,
+   "column": 4,
+   "row": 0,
+   "mass": 125130,
+   "massText": "125.1 GeV",
+   "charge": 0,
+   "spin": "0",
+   "colour": "None",
+   "forces": [
+    "weak",
+    "gravity"
+   ],
+   "lifetime": "About 10⁻²² seconds",
+   "antiName": "Itself",
+   "antiNote": "",
+   "summary": "A ripple in the Higgs field, which fills all of space and gives fundamental particles their mass.",
+   "role": "Without its field, electrons would have no mass and atoms could not form.",
+   "fact": "It is the only fundamental particle with no spin. Finding it took 48 years and the largest machine ever built.",
+   "predictedYear": 1964,
+   "predictedBy": "Robert Brout, François Englert, Peter Higgs and others",
+   "year": 2012,
+   "by": "ATLAS and CMS collaborations",
+   "where": "CERN, Geneva",
+   "how": "Proton collisions in the Large Hadron Collider gave extra pairs of photons and Z bosons at about 125 GeV."
+  }
+ ],
+ "prizes": [
+  {
+   "year": 1906,
+   "who": "J.J. Thomson",
+   "reason": "Studies of how gases conduct electricity, the work that revealed the electron.",
+   "found": [
+    "e"
+   ],
+   "related": []
+  },
+  {
+   "year": 1921,
+   "who": "Albert Einstein",
+   "reason": "The law of the photoelectric effect, which he explained with particles of light.",
+   "found": [],
+   "related": [
+    "gamma"
+   ]
+  },
+  {
+   "year": 1927,
+   "who": "Arthur H. Compton",
+   "reason": "The Compton effect: X-rays bouncing off electrons like particles. Shared with C.T.R. Wilson, for the cloud chamber.",
+   "found": [
+    "gamma"
+   ],
+   "related": []
+  },
+  {
+   "year": 1936,
+   "who": "Carl D. Anderson",
+   "reason": "The positron, the electron's antiparticle. Shared with Victor F. Hess, for cosmic rays.",
+   "found": [],
+   "related": [
+    "e"
+   ]
+  },
+  {
+   "year": 1965,
+   "who": "Sin-Itiro Tomonaga, Julian Schwinger and Richard P. Feynman",
+   "reason": "Quantum electrodynamics, the theory of how light and charged particles interact.",
+   "found": [],
+   "related": [
+    "gamma",
+    "e"
+   ]
+  },
+  {
+   "year": 1969,
+   "who": "Murray Gell-Mann",
+   "reason": "Sorting the elementary particles into families, the work that led to quarks.",
+   "found": [],
+   "related": [
+    "u",
+    "d",
+    "s"
+   ]
+  },
+  {
+   "year": 1976,
+   "who": "Burton Richter and Samuel C.C. Ting",
+   "reason": "The discovery of the J/psi, a heavy particle of a new kind, made of charm quarks.",
+   "found": [
+    "c"
+   ],
+   "related": []
+  },
+  {
+   "year": 1979,
+   "who": "Sheldon Glashow, Abdus Salam and Steven Weinberg",
+   "reason": "Uniting the weak and electromagnetic forces in one theory, which called for the W and Z.",
+   "found": [],
+   "related": [
+    "w",
+    "z"
+   ]
+  },
+  {
+   "year": 1984,
+   "who": "Carlo Rubbia and Simon van der Meer",
+   "reason": "Their part in the project that discovered the W and Z bosons.",
+   "found": [
+    "w",
+    "z"
+   ],
+   "related": []
+  },
+  {
+   "year": 1988,
+   "who": "Leon M. Lederman, Melvin Schwartz and Jack Steinberger",
+   "reason": "The neutrino beam method and the discovery of the muon neutrino.",
+   "found": [
+    "numu"
+   ],
+   "related": []
+  },
+  {
+   "year": 1990,
+   "who": "Jerome I. Friedman, Henry W. Kendall and Richard E. Taylor",
+   "reason": "Firing electrons deep into protons and neutrons, which showed quarks inside.",
+   "found": [
+    "u",
+    "d"
+   ],
+   "related": []
+  },
+  {
+   "year": 1995,
+   "who": "Martin L. Perl",
+   "reason": "The discovery of the tau. Shared with Frederick Reines.",
+   "found": [
+    "tau"
+   ],
+   "related": []
+  },
+  {
+   "year": 1995,
+   "who": "Frederick Reines",
+   "reason": "The detection of the neutrino. Shared with Martin L. Perl. Clyde Cowan had died in 1974.",
+   "found": [
+    "nue"
+   ],
+   "related": []
+  },
+  {
+   "year": 1999,
+   "who": "Gerardus 't Hooft and Martinus J.G. Veltman",
+   "reason": "Showing that the theory of the weak and electromagnetic forces gives exact answers.",
+   "found": [],
+   "related": [
+    "w",
+    "z"
+   ]
+  },
+  {
+   "year": 2004,
+   "who": "David J. Gross, H. David Politzer and Frank Wilczek",
+   "reason": "Asymptotic freedom: the strong force gets weaker when quarks are very close together.",
+   "found": [],
+   "related": [
+    "g"
+   ]
+  },
+  {
+   "year": 2008,
+   "who": "Makoto Kobayashi and Toshihide Maskawa",
+   "reason": "Broken symmetry that predicted at least three families of quarks. Shared with Yoichiro Nambu.",
+   "found": [],
+   "related": [
+    "b",
+    "t"
+   ]
+  },
+  {
+   "year": 2013,
+   "who": "François Englert and Peter Higgs",
+   "reason": "The mechanism that gives particles mass, confirmed when the Higgs boson was found.",
+   "found": [],
+   "related": [
+    "h"
+   ]
+  },
+  {
+   "year": 2015,
+   "who": "Takaaki Kajita and Arthur B. McDonald",
+   "reason": "Neutrino oscillations, which show that neutrinos have mass.",
+   "found": [],
+   "related": [
+    "nue",
+    "numu",
+    "nutau"
+   ]
+  }
+ ],
+ "hadrons": [
+  {
+   "kind": "baryon",
+   "quarks": "duu",
+   "symbol": "p",
+   "name": "Proton",
+   "mass": 938.27,
+   "note": "The heart of every hydrogen atom. As far as we know, it lives for ever."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "ddu",
+   "symbol": "n",
+   "name": "Neutron",
+   "mass": 939.57,
+   "note": "Sits in the nucleus beside the proton. On its own it lasts about 15 minutes."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "uuu",
+   "symbol": "Δ⁺⁺",
+   "name": "Delta plus plus",
+   "mass": 1232,
+   "note": "Three up quarks side by side. It helped show that quarks need a colour charge."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "ddd",
+   "symbol": "Δ⁻",
+   "name": "Delta minus",
+   "mass": 1232,
+   "note": "Three down quarks. It falls apart almost at once."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "dsu",
+   "symbol": "Λ⁰",
+   "name": "Lambda",
+   "mass": 1115.68,
+   "note": "The lightest baryon with a strange quark. It has been put inside nuclei to make hypernuclei."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "suu",
+   "symbol": "Σ⁺",
+   "name": "Sigma plus",
+   "mass": 1189.37,
+   "note": "A proton with its down quark swapped for a strange one."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "dds",
+   "symbol": "Σ⁻",
+   "name": "Sigma minus",
+   "mass": 1197.45,
+   "note": "A neutron with its up quark swapped for a strange one."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "ssu",
+   "symbol": "Ξ⁰",
+   "name": "Xi zero",
+   "mass": 1314.86,
+   "note": "Called a cascade particle, because it decays step by step."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "dss",
+   "symbol": "Ξ⁻",
+   "name": "Xi minus",
+   "mass": 1321.71,
+   "note": "Two strange quarks and a down. It decays in a cascade of steps."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "sss",
+   "symbol": "Ω⁻",
+   "name": "Omega minus",
+   "mass": 1672.45,
+   "note": "Gell-Mann predicted it, and in 1964 it was found just as he had said."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "cdu",
+   "symbol": "Λc⁺",
+   "name": "Charmed lambda",
+   "mass": 2286.46,
+   "note": "The lightest baryon with a charm quark."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "cuu",
+   "symbol": "Σc⁺⁺",
+   "name": "Charmed sigma plus plus",
+   "mass": 2454,
+   "note": "Two up quarks and a charm, with twice the charge of a proton."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "cdd",
+   "symbol": "Σc⁰",
+   "name": "Charmed sigma zero",
+   "mass": 2454,
+   "note": "Two down quarks and a charm quark. It carries no charge."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "csu",
+   "symbol": "Ξc⁺",
+   "name": "Charmed xi plus",
+   "mass": 2467.79,
+   "note": "Three different quarks: up, strange and charm."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "cds",
+   "symbol": "Ξc⁰",
+   "name": "Charmed xi zero",
+   "mass": 2470.5,
+   "note": "Three different quarks: down, strange and charm."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "css",
+   "symbol": "Ωc⁰",
+   "name": "Charmed omega",
+   "mass": 2695,
+   "note": "Two strange quarks and a charm quark."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "ccu",
+   "symbol": "Ξcc⁺⁺",
+   "name": "Double-charmed xi",
+   "mass": 3622,
+   "note": "Two heavy charm quarks and a light up quark, found at CERN in 2017."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "bdu",
+   "symbol": "Λb⁰",
+   "name": "Bottom lambda",
+   "mass": 5619.57,
+   "note": "The lightest baryon with a bottom quark. About six times as heavy as a proton."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "buu",
+   "symbol": "Σb⁺",
+   "name": "Bottom sigma plus",
+   "mass": 5811,
+   "note": "Two up quarks circling a heavy bottom quark."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "bdd",
+   "symbol": "Σb⁻",
+   "name": "Bottom sigma minus",
+   "mass": 5816,
+   "note": "Two down quarks circling a heavy bottom quark."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "bsu",
+   "symbol": "Ξb⁰",
+   "name": "Bottom xi zero",
+   "mass": 5792,
+   "note": "Up, strange and bottom: one quark from each generation."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "bds",
+   "symbol": "Ξb⁻",
+   "name": "Bottom xi minus",
+   "mass": 5797,
+   "note": "Down, strange and bottom, the lower quark of every generation."
+  },
+  {
+   "kind": "baryon",
+   "quarks": "bss",
+   "symbol": "Ωb⁻",
+   "name": "Bottom omega",
+   "mass": 6045.8,
+   "note": "Two strange quarks and a bottom quark."
+  },
+  {
+   "kind": "meson",
+   "quarks": "uu",
+   "symbol": "π⁰",
+   "name": "Neutral pion",
+   "mass": 134.98,
+   "note": "Really a mix of up-antiup and down-antidown. It turns into two photons."
+  },
+  {
+   "kind": "meson",
+   "quarks": "dd",
+   "symbol": "π⁰",
+   "name": "Neutral pion",
+   "mass": 134.98,
+   "note": "Really a mix of up-antiup and down-antidown. It turns into two photons."
+  },
+  {
+   "kind": "meson",
+   "quarks": "ud",
+   "symbol": "π⁺",
+   "name": "Pion plus",
+   "mass": 139.57,
+   "note": "The lightest charged particle made of quarks. Found in cosmic rays in 1947."
+  },
+  {
+   "kind": "meson",
+   "quarks": "du",
+   "symbol": "π⁻",
+   "name": "Pion minus",
+   "mass": 139.57,
+   "note": "The antiparticle of the pion plus. Pions help hold the nucleus together."
+  },
+  {
+   "kind": "meson",
+   "quarks": "us",
+   "symbol": "K⁺",
+   "name": "Kaon plus",
+   "mass": 493.68,
+   "note": "A strange particle that lives about 12 billionths of a second."
+  },
+  {
+   "kind": "meson",
+   "quarks": "su",
+   "symbol": "K⁻",
+   "name": "Kaon minus",
+   "mass": 493.68,
+   "note": "The antiparticle of the kaon plus."
+  },
+  {
+   "kind": "meson",
+   "quarks": "ds",
+   "symbol": "K⁰",
+   "name": "Neutral kaon",
+   "mass": 497.61,
+   "note": "It can turn into its own antiparticle and back again."
+  },
+  {
+   "kind": "meson",
+   "quarks": "sd",
+   "symbol": "K̄⁰",
+   "name": "Neutral antikaon",
+   "mass": 497.61,
+   "note": "Kaons gave the first proof, in 1964, that matter and antimatter do not behave exactly alike."
+  },
+  {
+   "kind": "meson",
+   "quarks": "ss",
+   "symbol": "φ",
+   "name": "Phi",
+   "mass": 1019.46,
+   "note": "A strange quark with its own antiquark. It usually splits into two kaons."
+  },
+  {
+   "kind": "meson",
+   "quarks": "cu",
+   "symbol": "D⁰",
+   "name": "D zero",
+   "mass": 1864.84,
+   "note": "The lightest meson with charm."
+  },
+  {
+   "kind": "meson",
+   "quarks": "uc",
+   "symbol": "D̄⁰",
+   "name": "Anti-D zero",
+   "mass": 1864.84,
+   "note": "The antiparticle of the D zero."
+  },
+  {
+   "kind": "meson",
+   "quarks": "cd",
+   "symbol": "D⁺",
+   "name": "D plus",
+   "mass": 1869.66,
+   "note": "It lives about 1 trillionth of a second."
+  },
+  {
+   "kind": "meson",
+   "quarks": "dc",
+   "symbol": "D⁻",
+   "name": "D minus",
+   "mass": 1869.66,
+   "note": "The antiparticle of the D plus."
+  },
+  {
+   "kind": "meson",
+   "quarks": "cs",
+   "symbol": "Ds⁺",
+   "name": "Strange D plus",
+   "mass": 1968.35,
+   "note": "Its decays make most of the tau neutrinos used in experiments."
+  },
+  {
+   "kind": "meson",
+   "quarks": "sc",
+   "symbol": "Ds⁻",
+   "name": "Strange D minus",
+   "mass": 1968.35,
+   "note": "The antiparticle of the strange D plus."
+  },
+  {
+   "kind": "meson",
+   "quarks": "cc",
+   "symbol": "J/ψ",
+   "name": "J/psi",
+   "mass": 3096.9,
+   "note": "Its discovery in 1974 proved that the charm quark is real."
+  },
+  {
+   "kind": "meson",
+   "quarks": "ub",
+   "symbol": "B⁺",
+   "name": "B plus",
+   "mass": 5279.41,
+   "note": "Made by the billion to compare matter with antimatter."
+  },
+  {
+   "kind": "meson",
+   "quarks": "bu",
+   "symbol": "B⁻",
+   "name": "B minus",
+   "mass": 5279.41,
+   "note": "The antiparticle of the B plus."
+  },
+  {
+   "kind": "meson",
+   "quarks": "db",
+   "symbol": "B⁰",
+   "name": "B zero",
+   "mass": 5279.72,
+   "note": "It can turn into its own antiparticle before it decays."
+  },
+  {
+   "kind": "meson",
+   "quarks": "bd",
+   "symbol": "B̄⁰",
+   "name": "Anti-B zero",
+   "mass": 5279.72,
+   "note": "The antiparticle of the B zero."
+  },
+  {
+   "kind": "meson",
+   "quarks": "sb",
+   "symbol": "Bs⁰",
+   "name": "Strange B",
+   "mass": 5366.93,
+   "note": "It flips to its antiparticle and back about 3 trillion times a second."
+  },
+  {
+   "kind": "meson",
+   "quarks": "bs",
+   "symbol": "B̄s⁰",
+   "name": "Strange anti-B",
+   "mass": 5366.93,
+   "note": "The antiparticle of the strange B."
+  },
+  {
+   "kind": "meson",
+   "quarks": "cb",
+   "symbol": "Bc⁺",
+   "name": "Charmed B plus",
+   "mass": 6274.47,
+   "note": "The only known kind of meson with two different heavy quarks."
+  },
+  {
+   "kind": "meson",
+   "quarks": "bc",
+   "symbol": "Bc⁻",
+   "name": "Charmed B minus",
+   "mass": 6274.47,
+   "note": "The antiparticle of the charmed B plus."
+  },
+  {
+   "kind": "meson",
+   "quarks": "bb",
+   "symbol": "Υ",
+   "name": "Upsilon",
+   "mass": 9460.4,
+   "note": "Its discovery in 1977 proved that the bottom quark is real."
+  }
+ ]
+}
