@@ -1,5 +1,6 @@
 # Secrets / credentials
 .env
+.env.*
 *.p8
 
 # Xcode / build artifacts

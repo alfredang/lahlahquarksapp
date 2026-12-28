@@ -3,7 +3,7 @@
 The 17 fundamental particles, interactive, in SwiftUI. Pair of `../../Android/lahlahquarksapp`. Offline, no backend.
 
 ## Identity (never change)
-- Bundle id `com.tertiaryinfotech.lahlahquarks`. Android: `sg.com.tertiarycourses.lahlahquarks`.
+- Bundle id `com.tertiaryinfotech.lahlahquarks`. Android: `sg.com.tertiarycourses.lahlahquarks`. App Store id 6852945784.
 - Always write "LahLah Quarks" (two capital Ls).
 
 ## Rules

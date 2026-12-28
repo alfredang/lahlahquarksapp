@@ -12,6 +12,8 @@ It works offline and has no account, ads or trackers.
 
 There is also an [Android version](https://github.com/alfredang/lahlahquarksapp_android).
 
+**App Store:** version 1.0 is in review. Once approved it will be at [apps.apple.com/app/id6852945784](https://apps.apple.com/app/id6852945784).
+
 ![iPhone screens: the chart, top quark, a proton, the timeline and the photon](docs/screenshots.png)
 
 ![iPad screens: the chart and the top quark](docs/ipad.png)
